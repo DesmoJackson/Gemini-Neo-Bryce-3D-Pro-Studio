@@ -1,0 +1,10 @@
+{
+  "name": "Gemini Neo · Bryce 3D Pro Studio (7)",
+  "description": "Ultrakomprimierte 16:9-Weitwinkel-3D-Bühne mit Spiegel-Ozean, prozeduraler Uhrskulptur, 3D-Repository-Graph, Live Neo-Agent und Echtzeit-Weltgenerierung über Genie 4.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
